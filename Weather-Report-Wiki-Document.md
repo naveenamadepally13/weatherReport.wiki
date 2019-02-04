@@ -1,5 +1,3 @@
-# Lab 2 Assignment
-
 ### Team: 3-2
 
 ### Team Members:
