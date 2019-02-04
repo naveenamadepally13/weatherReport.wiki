@@ -14,7 +14,7 @@ The purpose of this assignment is to develop a single page application, using bo
 
 HTML, CSS, Typescript
 
-### Tool Used: 
+### Tools Used: 
 
 WebStorm, GitHub
 
