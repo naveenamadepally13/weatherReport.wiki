@@ -22,7 +22,7 @@ WebStorm, GitHub
 
 ### Framework Used:
 
-Bootstrap-4, Angular-7
+Bootstrap-4, Angular-7.2.3
 
 ### Introduction:
 
