@@ -90,7 +90,7 @@ Validations are added to guide user if any incorrect input is provided. On the l
 ![General Message](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/General%20Instruction.png)
 
 If any incorrect state code or city name is entered and click on button error message will be displayed in the right grid asking user to enter the correct values.
-![Error Message](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/Error%20message.png)
+![Error Message](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/ErrorMessage.png)
 
 For validation we have used *ngIf="condition".
 
@@ -103,4 +103,4 @@ Correct API that we are using in Assignment: http://api.wunderground.com/api/36b
 
 **Conclusion:**
 
-While working on this assignment we learned HTML5, CSS, Bootstrap, Angular 7 and Typescript.
+While working on this assignment we learned HTML5, CSS, Bootstrap, Angular 7.2.3 and Typescript.
